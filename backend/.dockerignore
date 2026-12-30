@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.db
+*.db-shm
+*.db-wal
+data/
+.venv/
+venv/
+.env
+test_api.py
+

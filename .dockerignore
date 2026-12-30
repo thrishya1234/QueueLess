@@ -1,0 +1,29 @@
+# Git & IDE
+.git/
+.gitignore
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node / Frontend artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Python / Backend artifacts
+backend/__pycache__/
+backend/*.py[cod]
+backend/data/
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+backend/.venv/
+backend/venv/
+backend/.env
+backend/test_api.py
+
+# Secrets
+.env
+.env.local
