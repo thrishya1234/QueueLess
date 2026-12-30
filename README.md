@@ -322,3 +322,7 @@ Open **http://localhost:8080**.
    git commit -m "Describe your change"
    git push origin main
    ```
+
+## Backend Health Check
+
+Send a GET request to /api/health to check that the backend API is running.
